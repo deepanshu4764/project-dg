@@ -1,4 +1,10 @@
-# Frequency Domain Based Image Processing System
+# Image Processing Studio — Frequency-Domain Image Analysis
+
+Portfolio project · Maintained by [Deepanshu](https://github.com/deepanshu4764)
+
+## Problem and engineering approach
+
+Image enhancement and compression require balancing file size, detail and reconstruction quality. This desktop application demonstrates frequency-domain transformations, filtering and quantitative evaluation. Results depend on the source image and selected thresholds.
 
 This project is an end-to-end academic implementation of image processing in the frequency domain using Python.  
 It demonstrates transformation, filtering, compression, segmentation, reconstruction, and objective quality evaluation.
